@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Button from "@/components/ui/Button";
 
 export const metadata: Metadata = {
@@ -7,7 +8,25 @@ export const metadata: Metadata = {
     "See how Cognexa has helped enterprises across BFSI, Manufacturing, Healthcare, and Government with cybersecurity, AI automation, and knowledge intelligence.",
 };
 
-const caseStudies = [
+const caseStudies: {
+  industry: string;
+  tag: string;
+  tagColor: string;
+  title: string;
+  description: string;
+  outcomes: string[];
+  href?: string;
+}[] = [
+  {
+    industry: "Education Technology",
+    tag: "Brainwave",
+    tagColor: "bg-sapphire-500/10 text-sapphire-600 border-sapphire-500/20",
+    title: "How we built Brainwave with Claude Code and BTLITC",
+    description:
+      "A live JEE and NEET assessment platform built by a two-person team with AI-assisted engineering, backed by a verified question bank of 113,900+ questions.",
+    outcomes: ["113,900+ questions in production", "~1,000 disputed questions held for teacher review", "216+ commits by a two-person team"],
+    href: "/case-studies/brainwave",
+  },
   {
     industry: "BFSI",
     tag: "Surakshitam",
@@ -90,12 +109,21 @@ export default function CaseStudiesPage() {
                     </div>
                   ))}
                 </div>
-                <button className="text-sm font-semibold text-sapphire-500 hover:text-sapphire-600 inline-flex items-center gap-1 transition-colors">
-                  Read full case study
-                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                  </svg>
-                </button>
+                {cs.href ? (
+                  <Link href={cs.href} className="text-sm font-semibold text-sapphire-500 hover:text-sapphire-600 inline-flex items-center gap-1 transition-colors">
+                    Read full case study
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                    </svg>
+                  </Link>
+                ) : (
+                  <button className="text-sm font-semibold text-sapphire-500 hover:text-sapphire-600 inline-flex items-center gap-1 transition-colors">
+                    Read full case study
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                    </svg>
+                  </button>
+                )}
               </article>
             ))}
           </div>
