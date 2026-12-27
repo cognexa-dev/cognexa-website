@@ -5,6 +5,7 @@ import ProductSpotlights from "@/components/home/ProductSpotlights";
 import Process from "@/components/home/Process";
 import Industries from "@/components/home/Industries";
 import Credential from "@/components/ui/Credential";
+import RecentWork from "@/components/home/RecentWork";
 import CtaBand from "@/components/home/CtaBand";
 
 const BASE = "https://cognexa.in";
@@ -79,6 +80,7 @@ export default function Home() {
       <ProductSpotlights />
       <Process />
       <Industries />
+      <RecentWork />
       <Credential />
       <CtaBand />
     </>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Button from "@/components/ui/Button";
 import SectionHeader from "@/components/ui/SectionHeader";
 
@@ -241,6 +242,16 @@ export default function SurakshitamPage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="bg-paper border-t border-slate-100 py-14">
+        <div className="container-xl max-w-3xl text-center">
+          <h2 className="font-display font-bold text-2xl text-ink mb-3">See Kavach in a real office</h2>
+          <p className="text-muted mb-5">Read how our pilot runs in a 40–50 user office, including the problems we found and fixed.</p>
+          <Link href="/case-studies/kavach-office-firewall-pilot" className="font-semibold text-crimson-600 hover:underline">
+            Read the Kavach pilot case study →
+          </Link>
         </div>
       </section>
 

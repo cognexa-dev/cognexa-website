@@ -44,6 +44,17 @@ export default async function CaseStudyPage({ params }: Props) {
 
       <div className="container-xl py-14 lg:py-20 grid lg:grid-cols-3 gap-12 lg:gap-16">
         <article className="lg:col-span-2 space-y-12">
+          <section aria-label={cs.flow.title} className="rounded-2xl border border-slate-100 bg-paper p-6">
+            <h2 className="text-sm font-semibold text-ink mb-4">{cs.flow.title}</h2>
+            <ol className="flex flex-col sm:flex-row sm:flex-wrap gap-3">
+              {cs.flow.steps.map((step, i) => (
+                <li key={step} className="flex items-center gap-3 text-sm font-semibold text-ink">
+                  <span className="rounded-lg border border-slate-200 bg-white px-3 py-2">{step}</span>
+                  {i < cs.flow.steps.length - 1 && <span aria-hidden="true" className="hidden sm:inline text-muted">→</span>}
+                </li>
+              ))}
+            </ol>
+          </section>
           {cs.sections.map((s) => (
             <section key={s.heading}>
               <h2 className="font-display font-bold text-2xl text-ink mb-4">{s.heading}</h2>

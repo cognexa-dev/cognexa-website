@@ -146,9 +146,9 @@ export default function Industries() {
 
       <div className="relative container-xl">
         <SectionHeader
-          eyebrow="Industries we serve"
+          eyebrow="Where we can help"
           title="Built for sectors where failure is not an option."
-          description="Every industry has distinct compliance requirements, operational rhythms, and risk profiles. We have built for all of them."
+          description="Every industry has distinct compliance requirements, operational rhythms, and risk profiles. Here is how our services can apply to each."
           light
           className="mb-12"
         />
