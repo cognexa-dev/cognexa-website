@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Button from "@/components/ui/Button";
+import Credential from "@/components/ui/Credential";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -31,7 +32,8 @@ export default function AutomationPage() {
           </div>
         </div>
       </div>
-      <div className="section-pad bg-paper">
+      <Credential />
+      <div className="section-pad bg-white">
         <div className="container-xl text-center">
           <p className="text-muted text-lg mb-8">
             Full automation platform details are covered on the Aurobit product page.

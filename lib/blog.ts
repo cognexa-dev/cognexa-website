@@ -82,7 +82,7 @@ export const posts: BlogPost[] = [
       {
         type: "paragraph",
         content:
-          "We have assessed the security posture of dozens of Indian enterprises across BFSI, manufacturing, and healthcare over the past two years. The gap we see most consistently is not technical — it is procedural. The detection capability often exists. What is missing is a documented, tested process that turns a detection event into a filed report within six hours.",
+          "The common gap in meeting the six-hour rule is often procedural, not technical. The detection capability may exist, but there is no documented, tested process that turns an alert into a filed report.",
       },
       {
         type: "list",
@@ -153,7 +153,7 @@ export const posts: BlogPost[] = [
         type: "callout",
         variant: "insight",
         content:
-          "Organisations using automated runbooks for incident response consistently reduce their mean time to report by 65-80% compared to manual processes. The investment in automation pays for itself the first time you face a real incident.",
+          "Automated runbooks can reduce the time needed to prepare a report, because the first steps no longer depend on someone doing them by hand.",
       },
       {
         type: "heading",
@@ -163,7 +163,7 @@ export const posts: BlogPost[] = [
       {
         type: "paragraph",
         content:
-          "Cognexa's Surakshitam platform integrates Kavach (managed firewall), Durg (continuous vulnerability scanning), and our 24/7 security operations team into a single managed service. For CERT-In compliance specifically, Surakshitam provides pre-built incident classification matrices, automated log centralisation, a maintained CERT-In report template, and a tested escalation runbook — all included in the standard deployment. Clients have used this to file accurate CERT-In reports within 90 minutes of detection.",
+          "Cognexa's Surakshitam platform integrates Kavach (managed firewall), Durg (continuous vulnerability scanning) and health monitoring into a single managed service. For CERT-In readiness, we can help you set up central logging, an incident classification matrix, a report template and an escalation runbook.",
       },
       {
         type: "paragraph",
@@ -321,12 +321,12 @@ export const posts: BlogPost[] = [
       {
         type: "paragraph",
         content:
-          "A large manufacturing company we work with had a simple problem: their IT operations team was receiving an average of 340 monitoring alerts per day. The team had six people. After filtering out noise, roughly 80 genuine incidents required investigation each day. Each took an average of 22 minutes to triage, classify, and route. That is 29 hours of triage work — per day — before any remediation had started.",
+          "Consider an illustrative example: an IT operations team of six people receives 340 monitoring alerts per day. After filtering out noise, roughly 80 genuine incidents need investigation each day. Each takes 22 minutes to triage, classify, and route. That is 29 hours of triage work per day, before any remediation starts.",
       },
       {
         type: "paragraph",
         content:
-          "This is not unusual. It is what most enterprise IT environments look like at scale. The monitoring tools are doing their job. The problem is what happens after the alert fires.",
+          "In a case like this, the monitoring tools are doing their job. The problem is what happens after the alert fires.",
       },
       {
         type: "heading",
@@ -366,7 +366,7 @@ export const posts: BlogPost[] = [
         type: "callout",
         variant: "insight",
         content:
-          "Aurobit customers typically see 80-94% of incidents automatically classified and routed within the first 30 days of deployment, with a 55-65% reduction in mean time to resolution (MTTR) and a corresponding reduction in overnight escalations.",
+          "Results depend on your alert volume and how well your runbooks are documented. Measure your own baseline first, then compare it after automating a small set of incident types.",
       },
       {
         type: "heading",
@@ -413,7 +413,7 @@ export const posts: BlogPost[] = [
         items: [
           "Start with your top 10 most common incident types and build runbooks for each",
           "Measure your current MTTR across those incident types as a baseline",
-          "Deploy automation for those 10 types first — expect 60-70% MTTR reduction within 60 days",
+          "Deploy automation for those 10 types first and measure the change in MTTR",
           "Expand to predictive analytics in phase two once the triage automation is stable",
         ],
       },
@@ -505,7 +505,7 @@ export const posts: BlogPost[] = [
         type: "callout",
         variant: "insight",
         content:
-          "In our Shastra penetration testing engagements, approximately 40% of the critical findings we report are not in any CVE database. They are configuration issues, logic flaws, or chained attack paths that no automated scanner would detect.",
+          "Many serious weaknesses are not in any CVE database. They are configuration issues, logic flaws, or chained attack paths that automated scanners often miss.",
       },
       {
         type: "heading",
@@ -760,7 +760,7 @@ export const posts: BlogPost[] = [
       {
         type: "paragraph",
         content:
-          "For a typical mid-size Indian enterprise, we commonly find: 8-15% duplicate rate in vendor master, 12-20% duplicate rate in customer master, 5-10% of item codes active in the ERP that are either obsolete or duplicates of other items.",
+          "Common problems to look for are duplicate vendors, duplicate customers, and active item codes that are obsolete or duplicate other items.",
       },
       {
         type: "heading",
@@ -786,7 +786,7 @@ export const posts: BlogPost[] = [
         type: "callout",
         variant: "insight",
         content:
-          "Our data management practice has cleaned over 10,000 enterprise data records across ERP platforms including SAP, Oracle, Microsoft Dynamics, and Infor. The single most common finding: organisations have 2-3x more active records than they have active business relationships. The cleanup consistently reduces storage costs, improves query performance, and makes analytics materially more accurate.",
+          "Start by comparing the number of active records with the number of active business relationships. A large difference usually points to duplicates or obsolete entries that need review.",
       },
       {
         type: "heading",

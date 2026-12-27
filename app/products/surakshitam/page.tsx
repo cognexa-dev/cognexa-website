@@ -7,11 +7,11 @@ const BASE = "https://cognexa.in";
 export const metadata: Metadata = {
   title: "Surakshitam — Enterprise Cybersecurity Suite",
   description:
-    "Surakshitam by Cognexa combines Kavach (managed firewall), Durg (vulnerability scanning), and Shastra (pen testing) into one enterprise cybersecurity suite with a 15-minute incident response SLA.",
+    "Surakshitam by Cognexa combines Kavach (managed firewall), Durg (vulnerability scanning), and Shastra (pen testing) into one cybersecurity suite.",
   alternates: { canonical: `${BASE}/products/surakshitam` },
   openGraph: {
     title: "Surakshitam — Enterprise Cybersecurity Suite | Cognexa",
-    description: "Kavach firewall, Durg vulnerability scanning, Shastra pen testing — 24/7 managed security for enterprise.",
+    description: "Kavach firewall, Durg vulnerability scanning, Shastra pen testing from Cognexa.",
     url: `${BASE}/products/surakshitam`,
   },
 };
@@ -27,14 +27,13 @@ const pageSchema = {
       applicationCategory: "SecurityApplication",
       operatingSystem: "Any",
       description:
-        "Surakshitam is a comprehensive enterprise cybersecurity suite by Cognexa Technologies, combining managed firewall (Kavach), automated vulnerability scanning (Durg), and professional penetration testing (Shastra), backed by a 15-minute critical incident response SLA.",
+        "Surakshitam is a comprehensive enterprise cybersecurity suite by Cognexa Technologies, combining managed firewall (Kavach), automated vulnerability scanning (Durg), and professional penetration testing (Shastra).",
       featureList: [
         "Kavach — managed firewall and perimeter defense",
         "Durg — automated vulnerability scanning and CVSS prioritization",
         "Shastra — professional penetration testing",
-        "24/7 security operations and incident response",
-        "15-minute critical incident response SLA",
-        "Compliance-ready reporting",
+        "Automated health monitoring and alerts",
+        "Security reporting",
       ],
       provider: { "@id": `${BASE}/#organization` },
       url: `${BASE}/products/surakshitam`,
@@ -47,7 +46,7 @@ const pageSchema = {
           name: "What is Surakshitam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Surakshitam is Cognexa's enterprise cybersecurity platform comprising three modules: Kavach (managed firewall), Durg (vulnerability scanning), and Shastra (penetration testing), supported by 24/7 security operations with a 15-minute critical response SLA.",
+            text: "Surakshitam is Cognexa's enterprise cybersecurity platform comprising three modules: Kavach (managed firewall), Durg (vulnerability scanning), and Shastra (penetration testing).",
           },
         },
         {
@@ -76,10 +75,10 @@ const pageSchema = {
         },
         {
           "@type": "Question",
-          name: "What is the incident response SLA for Surakshitam?",
+          name: "What response times does Surakshitam offer?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Cognexa targets a 15-minute critical incident response time for Surakshitam customers, backed by 24/7 security operations coverage.",
+            text: "Support hours and response times are agreed in writing in each service contract.",
           },
         },
       ],
@@ -162,10 +161,10 @@ const modules = [
 ];
 
 const stats = [
-  { value: "15 min", label: "Critical incident response SLA" },
-  { value: "24/7", label: "Security operations availability" },
-  { value: "100%", label: "Compliance-ready reporting" },
-  { value: "Zero", label: "Vendor lock-in" },
+  { value: "Kavach", label: "Managed firewall" },
+  { value: "Durg", label: "Vulnerability scanning" },
+  { value: "Shastra", label: "Penetration testing" },
+  { value: "OPNsense", label: "Open-source firewall base" },
 ];
 
 export default function SurakshitamPage() {
@@ -184,7 +183,7 @@ export default function SurakshitamPage() {
               Surakshitam
             </h1>
             <p className="text-white/60 text-xl leading-relaxed mb-8 max-w-xl">
-              A complete enterprise cybersecurity suite — managed firewall, vulnerability scanning, and penetration testing — backed by a 15-minute critical response guarantee.
+              A complete enterprise cybersecurity suite — managed firewall, vulnerability scanning, and penetration testing.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button href="/contact" variant="crimson" size="lg">

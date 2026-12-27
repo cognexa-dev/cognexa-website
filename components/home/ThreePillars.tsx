@@ -15,12 +15,12 @@ const pillars = [
     borderHover: "hover:border-crimson-200",
     ctaColor: "text-crimson-600 hover:text-crimson-700",
     description:
-      "Defense-grade cybersecurity for enterprises that cannot afford a breach. Continuous monitoring, threat detection, and a 15-minute critical response guarantee.",
+      "Practical security for your office network: a managed firewall, vulnerability checks, and clear advice on what to fix first.",
     capabilities: [
       "Kavach — Managed firewall and perimeter defense",
       "Durg — Automated vulnerability detection and reporting",
       "Shastra — Ethical penetration testing and risk assessment",
-      "24/7 security operations and incident response",
+      "Automated health monitoring and alerts",
     ],
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="#DC2626" strokeWidth={1.5}>
@@ -87,7 +87,7 @@ const dataService = {
   href: "/solutions/data-management",
   description:
     "Data that is not trusted is not used. We clean, deduplicate, enrich, and govern your master data — so every downstream system works from a single source of truth.",
-  stats: ["10,000+ records cleaned", "MDM strategy and implementation", "Compliance-ready governance"],
+  stats: ["Data cleansing and deduplication", "MDM strategy and implementation", "Compliance-ready governance"],
 };
 
 export default function ThreePillars() {

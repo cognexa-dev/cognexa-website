@@ -33,7 +33,7 @@ function HeroDiagram() {
         {/* Shield icon */}
         <path d="M380 73 C385 73 390 75.5 390 75.5V83.5C390 88.5 385.5 92.5 380 93.5C374.5 92.5 370 88.5 370 83.5V75.5C370 75.5 375 73 380 73Z" stroke="#EF4444" strokeWidth="1.5" fill="none"/>
         <text x="380" y="107" textAnchor="middle" fill="rgba(252,165,165,0.9)" fontSize="10" fontWeight="600" fontFamily="system-ui">Surakshitam</text>
-        <text x="380" y="118" textAnchor="middle" fill="rgba(252,165,165,0.5)" fontSize="8" fontFamily="system-ui">24/7 Protection</text>
+        <text x="380" y="118" textAnchor="middle" fill="rgba(252,165,165,0.5)" fontSize="8" fontFamily="system-ui">Managed Firewall</text>
 
         {/* Aurobit node - bottom left */}
         <circle cx="100" cy="290" r="42" fill="rgba(15,118,110,0.1)" stroke="rgba(15,118,110,0.3)" strokeWidth="1.5" />
@@ -47,7 +47,7 @@ function HeroDiagram() {
         <line x1="91" y1="284" x2="91" y2="296" stroke="#14B8A6" strokeWidth="1" />
         <line x1="109" y1="284" x2="109" y2="296" stroke="#14B8A6" strokeWidth="1" />
         <text x="100" y="310" textAnchor="middle" fill="rgba(94,234,212,0.9)" fontSize="10" fontWeight="600" fontFamily="system-ui">Aurobit</text>
-        <text x="100" y="321" textAnchor="middle" fill="rgba(94,234,212,0.5)" fontSize="8" fontFamily="system-ui">AIOps Active</text>
+        <text x="100" y="321" textAnchor="middle" fill="rgba(94,234,212,0.5)" fontSize="8" fontFamily="system-ui">Automation</text>
 
         {/* Vidya AI node - bottom right */}
         <circle cx="380" cy="290" r="42" fill="rgba(13,148,136,0.1)" stroke="rgba(13,148,136,0.3)" strokeWidth="1.5" />
@@ -57,7 +57,7 @@ function HeroDiagram() {
         <line x1="376" y1="287" x2="384" y2="287" stroke="#2DD4BF" strokeWidth="1"/>
         <line x1="376" y1="291" x2="381" y2="291" stroke="#2DD4BF" strokeWidth="1"/>
         <text x="380" y="310" textAnchor="middle" fill="rgba(153,246,228,0.9)" fontSize="10" fontWeight="600" fontFamily="system-ui">Vidya AI</text>
-        <text x="380" y="321" textAnchor="middle" fill="rgba(153,246,228,0.5)" fontSize="8" fontFamily="system-ui">70% Query ↓</text>
+        <text x="380" y="321" textAnchor="middle" fill="rgba(153,246,228,0.5)" fontSize="8" fontFamily="system-ui">Private AI</text>
 
         {/* Data node center-bottom */}
         <circle cx="240" cy="320" r="32" fill="rgba(27,79,216,0.08)" stroke="rgba(27,79,216,0.2)" strokeWidth="1" />

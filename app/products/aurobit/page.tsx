@@ -7,7 +7,7 @@ const BASE = "https://cognexa.in";
 export const metadata: Metadata = {
   title: "Aurobit — AI Automation & AIOps Platform",
   description:
-    "Aurobit by Cognexa automates runbooks, incident management, and AIOps workflows for enterprise operations. Reduce MTTR by 60% and automate 94% of incidents.",
+    "Aurobit by Cognexa automates runbooks, incident management, and AIOps workflows for enterprise operations.",
   alternates: { canonical: `${BASE}/products/aurobit` },
   openGraph: {
     title: "Aurobit — AI Automation & AIOps Platform | Cognexa",
@@ -71,7 +71,7 @@ const pageSchema = {
           name: "How does Aurobit reduce operational overhead?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Aurobit automatically classifies, routes, and resolves up to 94% of operational incidents without human intervention. This reduces mean time to resolution (MTTR) by up to 60% and frees IT teams to focus on strategic work rather than routine triage.",
+            text: "Aurobit is designed to classify and route routine incidents and run agreed fixes automatically. The aim is to free IT teams to focus on strategic work rather than routine triage.",
           },
         },
       ],
@@ -131,10 +131,10 @@ const capabilities = [
 ];
 
 const outcomes = [
-  { metric: "60%", label: "Reduction in mean time to resolution (MTTR)" },
-  { metric: "40%", label: "Drop in manual operational overhead" },
-  { metric: "3×", label: "Faster incident detection vs. manual monitoring" },
-  { metric: "24/7", label: "Continuous automated operations coverage" },
+  { metric: "Runbooks", label: "Routine fixes, automated" },
+  { metric: "Incidents", label: "Classified and routed" },
+  { metric: "Alerts", label: "Grouped to reduce noise" },
+  { metric: "Workflows", label: "Connected across tools" },
 ];
 
 export default function AurobitPage() {

@@ -103,7 +103,7 @@ function SurakshitamVisual() {
         </div>
         <div className="flex items-center gap-1.5">
           <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
-          <span className="text-green-400 text-[10px] font-semibold">LIVE</span>
+          <span className="text-green-400 text-[10px] font-semibold">SAMPLE</span>
         </div>
       </div>
 
@@ -188,7 +188,7 @@ function SurakshitamVisual() {
         <div className="rounded-xl bg-white/3 border border-white/6 overflow-hidden">
           <div className="flex items-center justify-between px-3.5 py-2 border-b border-white/5">
             <span className="text-white/30 text-[10px] font-semibold uppercase tracking-wider">Recent events</span>
-            <span className="text-white/20 text-[10px]">Response SLA: 15 min</span>
+            <span className="text-white/20 text-[10px]">Sample data</span>
           </div>
           <div className="divide-y divide-white/4">
             {[
@@ -214,7 +214,7 @@ function SurakshitamVisual() {
             </svg>
             <span className="text-green-400 text-[11px] font-semibold">No critical threats</span>
           </div>
-          <span className="text-white/20 text-[10px]">24/7 SOC monitoring active</span>
+          <span className="text-white/20 text-[10px]">Illustrative screen</span>
         </div>
       </div>
     </div>
@@ -235,7 +235,7 @@ function AurobitVisual() {
           <span className="text-white/30 text-[11px] font-mono ml-2">aurobit — ops intelligence</span>
         </div>
         <div className="flex items-center gap-3">
-          <span className="text-white/30 text-[10px]">Last 24h</span>
+          <span className="text-white/30 text-[10px]">Sample data</span>
           <div className="flex items-center gap-1.5">
             <span className="w-1.5 h-1.5 rounded-full bg-teal-400 animate-pulse" />
             <span className="text-teal-400 text-[10px] font-semibold">AIOps active</span>
@@ -531,7 +531,7 @@ export default function ProductSpotlights() {
             product="Surakshitam"
             productHref="/products/surakshitam"
             headline="Close the gaps in your security posture before they are exploited."
-            description="Surakshitam is a comprehensive cybersecurity suite combining managed firewall, continuous vulnerability scanning, and professional penetration testing — backed by a 15-minute critical response guarantee."
+            description="Surakshitam is a comprehensive cybersecurity suite combining managed firewall, continuous vulnerability scanning, and professional penetration testing."
             subProducts={[
               { name: "Kavach", desc: "Managed firewall and perimeter defense" },
               { name: "Durg", desc: "Automated vulnerability detection" },
@@ -541,7 +541,7 @@ export default function ProductSpotlights() {
               { title: "Kavach — Managed firewall", desc: "Perimeter defense tuned to your network topology, not generic rulesets." },
               { title: "Durg — Vulnerability scanning", desc: "Continuous, automated detection and prioritized remediation reporting." },
               { title: "Shastra — Penetration testing", desc: "Red-team exercises that test your defenses under real-world conditions." },
-              { title: "24/7 incident response", desc: "15-minute response SLA for critical threats. Always staffed." },
+              { title: "Health monitoring", desc: "Automated checks and alerts for the firewalls we manage." },
             ]}
             accent="crimson"
             accentLight="crimson-50"

@@ -33,7 +33,7 @@ const sections = [
     heading: "Product and Service Information",
     content: [
       "Information about Cognexa's products and services on this Site is provided for general informational purposes. Product specifications, pricing, and availability may change. Actual service terms are governed by the applicable engagement agreements.",
-      "Case study outcomes and statistics referenced on this Site represent results achieved in specific client contexts and are not a guarantee of similar results for any prospective client.",
+      "Case studies, sample screens and figures on this Site are for information only and are not a guarantee of similar results.",
     ],
   },
   {

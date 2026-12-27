@@ -5,7 +5,7 @@ import Industries from "@/components/home/Industries";
 export const metadata: Metadata = {
   title: "Industries",
   description:
-    "Cognexa serves enterprises in BFSI, Manufacturing, Healthcare, Government, and Retail with tailored cybersecurity, AI automation, and knowledge intelligence solutions.",
+    "For BFSI, Manufacturing, Healthcare, Government, and Retail: cybersecurity, AI automation, and knowledge intelligence solutions.",
 };
 
 export default function IndustriesPage() {

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Button from "@/components/ui/Button";
+import { caseStudies as projects } from "@/lib/caseStudies";
 
 export const metadata: Metadata = {
   title: "Case Studies",
   description:
-    "See how Cognexa has helped enterprises across BFSI, Manufacturing, Healthcare, and Government with cybersecurity, AI automation, and knowledge intelligence.",
+    "Projects built by the Cognexa team, described with the facts we can show.",
 };
 
 const caseStudies: {
@@ -27,42 +28,7 @@ const caseStudies: {
     outcomes: ["113,900+ questions in production", "~1,000 disputed questions held for teacher review", "216+ commits by a two-person team"],
     href: "/case-studies/brainwave",
   },
-  {
-    industry: "BFSI",
-    tag: "Surakshitam",
-    tagColor: "bg-crimson-500/10 text-crimson-600 border-crimson-500/20",
-    title: "Regional co-operative bank reduces incident response time by 65%",
-    description:
-      "A regional bank with 200+ branches deployed Surakshitam across its core banking and ATM network. Within 90 days, the security team achieved a 65% reduction in mean time to respond to critical incidents.",
-    outcomes: ["65% faster incident response", "200+ endpoints protected", "Zero critical breaches in 18 months"],
-  },
-  {
-    industry: "Manufacturing",
-    tag: "Aurobit",
-    tagColor: "bg-teal-600/10 text-teal-700 border-teal-600/20",
-    title: "Auto-components manufacturer automates 80% of IT incident triage",
-    description:
-      "A mid-size manufacturing company was spending 40% of IT capacity on incident triage. After deploying Aurobit, 80% of incidents were automatically classified, routed, and resolved without human intervention.",
-    outcomes: ["80% of incidents auto-resolved", "40% reduction in IT overhead", "3× faster production uptime recovery"],
-  },
-  {
-    industry: "Healthcare",
-    tag: "Vidya AI",
-    tagColor: "bg-aqua-600/10 text-aqua-700 border-aqua-600/20",
-    title: "500-bed hospital cuts policy query volume by 70% with Vidya AI",
-    description:
-      "A multi-speciality hospital deployed Vidya AI over its clinical protocols, HR policies, and administrative SOPs. Staff can now query 12,000+ documents in English, Hindi, and Marathi — with answers in under one second.",
-    outcomes: ["70% fewer HR queries", "12,000+ documents indexed", "Marathi + Hindi + English support"],
-  },
-  {
-    industry: "Government",
-    tag: "Surakshitam",
-    tagColor: "bg-crimson-500/10 text-crimson-600 border-crimson-500/20",
-    title: "State government department passes security audit after Surakshitam deployment",
-    description:
-      "A state government IT department facing a mandatory CERT-In compliance audit engaged Cognexa. Within 60 days, Surakshitam was deployed, vulnerabilities were remediated, and the department passed the audit.",
-    outcomes: ["CERT-In audit passed", "All critical vulnerabilities closed", "60-day deployment timeline"],
-  },
+  ...projects.map((p) => ({ ...p, href: `/case-studies/${p.slug}` })),
 ];
 
 export default function CaseStudiesPage() {
@@ -76,7 +42,7 @@ export default function CaseStudiesPage() {
             See it in practice.
           </h1>
           <p className="text-white/60 text-lg max-w-xl">
-            How Cognexa platforms deliver measurable outcomes for enterprises across India.
+            Projects built by our team. We name clients only with their permission.
           </p>
         </div>
       </div>
@@ -134,7 +100,7 @@ export default function CaseStudiesPage() {
         <div className="absolute inset-0 grid-dots opacity-30" />
         <div className="relative container-xl text-center">
           <h2 className="font-display font-bold text-2xl lg:text-3xl text-white mb-4 text-balance">
-            Want to see results like these in your organization?
+            Want to discuss your own project?
           </h2>
           <Button href="/contact" variant="primary" size="lg">
             Book a Free Audit →

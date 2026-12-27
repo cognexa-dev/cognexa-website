@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Hero from "@/components/home/Hero";
 import ThreePillars from "@/components/home/ThreePillars";
-import ProofBand from "@/components/home/ProofBand";
 import ProductSpotlights from "@/components/home/ProductSpotlights";
 import Process from "@/components/home/Process";
 import Industries from "@/components/home/Industries";
-import TrustLogos from "@/components/home/TrustLogos";
+import Credential from "@/components/ui/Credential";
 import CtaBand from "@/components/home/CtaBand";
 
 const BASE = "https://cognexa.in";
@@ -23,7 +22,7 @@ const homeSchema = {
       url: BASE,
       name: "Cognexa Technologies — Intelligence Infrastructure for the Modern Enterprise",
       description:
-        "Cognexa delivers enterprise cybersecurity (Surakshitam), AI automation (Aurobit), and knowledge intelligence (Vidya AI) platforms to mid-to-large businesses across India.",
+        "Cognexa delivers enterprise cybersecurity (Surakshitam), AI automation (Aurobit), and knowledge intelligence (Vidya AI) for businesses in India.",
       isPartOf: { "@id": `${BASE}/#website` },
       about: { "@id": `${BASE}/#organization` },
       inLanguage: "en-IN",
@@ -41,10 +40,10 @@ const homeSchema = {
         },
         {
           "@type": "Question",
-          name: "Which industries does Cognexa serve?",
+          name: "Which industries does Cognexa work with?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Cognexa serves enterprises across Banking and Financial Services (BFSI), Manufacturing and Supply Chain, Healthcare and Life Sciences, Government and Public Sector, and Retail and Logistics.",
+            text: "Cognexa offers services for businesses in financial services, manufacturing, healthcare, the public sector, retail and logistics.",
           },
         },
         {
@@ -60,7 +59,7 @@ const homeSchema = {
           name: "Is Cognexa based in India?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. Cognexa Technologies is an India-based enterprise technology company, with implementations across BFSI, manufacturing, healthcare, government, and retail sectors throughout India.",
+            text: "Yes. Cognexa Technologies is an India-based enterprise technology company.",
           },
         },
       ],
@@ -77,11 +76,10 @@ export default function Home() {
       />
       <Hero />
       <ThreePillars />
-      <ProofBand />
       <ProductSpotlights />
       <Process />
       <Industries />
-      <TrustLogos />
+      <Credential />
       <CtaBand />
     </>
   );

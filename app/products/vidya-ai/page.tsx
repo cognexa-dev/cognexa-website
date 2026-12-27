@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: `${BASE}/products/vidya-ai` },
   openGraph: {
     title: "Vidya AI — Private Enterprise Knowledge Assistant | Cognexa",
-    description: "Private LLM knowledge base for HR policies, SOPs, and compliance. 70% fewer admin queries. On-premise deployment.",
+    description: "Private LLM knowledge base for HR policies, SOPs, and compliance. On-premise deployment.",
     url: `${BASE}/products/vidya-ai`,
   },
 };
@@ -35,7 +35,6 @@ const pageSchema = {
         "Role-based access control and audit logging",
         "Query analytics and knowledge gap detection",
         "Slack, Teams, web, and mobile access",
-        "70% reduction in repetitive HR queries",
       ],
       offers: {
         "@type": "Offer",
@@ -97,10 +96,10 @@ const pageSchema = {
         },
         {
           "@type": "Question",
-          name: "What is the ROI of Vidya AI for a 500-employee company?",
+          name: "How is the value of Vidya AI measured?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "For a 500-employee company, Vidya AI typically delivers a 70% reduction in repetitive HR queries, saving significant time for HR teams, and a 60% reduction in IT support tickets through self-service knowledge access. Annual productivity gains can exceed ₹70 lakhs.",
+            text: "We agree the measures with you before starting, such as the number of repeated HR and IT questions, and compare them before and after.",
           },
         },
       ],
@@ -171,7 +170,7 @@ const useCases = [
       "Referral bonus and performance review details",
       "Onboarding checklists and joining formalities",
     ],
-    outcome: "70% reduction in repetitive HR queries",
+    outcome: "Aim: fewer repeated HR questions",
   },
   {
     department: "IT & Security",
@@ -182,7 +181,7 @@ const useCases = [
       "Software installation approval workflow",
       "Data classification and handling guidelines",
     ],
-    outcome: "60% fewer IT support tickets",
+    outcome: "Aim: fewer routine IT tickets",
   },
   {
     department: "Operations & Safety",
@@ -193,7 +192,7 @@ const useCases = [
       "Machine maintenance checklists",
       "Incident reporting process",
     ],
-    outcome: "Zero SOP compliance gaps",
+    outcome: "Aim: SOPs that are easy to find",
   },
   {
     department: "Compliance & Legal",
@@ -204,14 +203,14 @@ const useCases = [
       "Contract approval workflow",
       "Audit preparation document access",
     ],
-    outcome: "100% audit-ready knowledge access",
+    outcome: "Aim: faster audit preparation",
   },
 ];
 
 const roiStats = [
-  { value: "70%", label: "Reduction in HR admin queries" },
-  { value: "60%", label: "Fewer IT support tickets" },
-  { value: "< 1 sec", label: "Average query response time" },
+  { value: "Private", label: "Runs on your own servers" },
+  { value: "Cited", label: "Answers link to their source" },
+  { value: "Multilingual", label: "English, Hindi and regional languages" },
   { value: "0", label: "Data leaves your network" },
 ];
 

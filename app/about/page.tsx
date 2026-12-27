@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Button from "@/components/ui/Button";
+import Credential from "@/components/ui/Credential";
 
 export const metadata: Metadata = {
   title: "About Cognexa Technologies",
@@ -109,6 +110,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <Credential />
 
       {/* Values */}
       <section className="section-pad bg-paper border-t border-slate-100">

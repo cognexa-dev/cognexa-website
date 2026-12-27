@@ -5,7 +5,7 @@ import SectionHeader from "@/components/ui/SectionHeader";
 export const metadata: Metadata = {
   title: "Enterprise Data Management",
   description:
-    "Master Data Management, data cleansing, deduplication, and enrichment services from Cognexa. Over 10,000 data records cleaned across enterprise projects.",
+    "Master Data Management, data cleansing, deduplication, and enrichment services from Cognexa.",
 };
 
 const services = [
@@ -17,7 +17,7 @@ const services = [
   {
     title: "Data Cleansing and Deduplication",
     description:
-      "Systematic identification and removal of duplicate, incomplete, and inaccurate records. We have cleaned over 10,000 enterprise data records across ERP, CRM, and SCM systems.",
+      "Systematic identification and removal of duplicate, incomplete, and inaccurate records. We work with ERP, CRM, and SCM data.",
   },
   {
     title: "Data Enrichment",
@@ -56,8 +56,8 @@ export default function DataManagementPage() {
           </div>
           <div className="grid grid-cols-3 gap-8 mt-16 pt-16 border-t border-white/10">
             <div>
-              <p className="font-display font-bold text-3xl text-sapphire-400 mb-1">10,000+</p>
-              <p className="text-white/50 text-sm">Data records cleaned</p>
+              <p className="font-display font-bold text-3xl text-sapphire-400 mb-1">Clean</p>
+              <p className="text-white/50 text-sm">Cleansing + deduplication</p>
             </div>
             <div>
               <p className="font-display font-bold text-3xl text-sapphire-400 mb-1">MDM</p>

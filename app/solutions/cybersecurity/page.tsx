@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Cybersecurity Solutions — Surakshitam",
   description:
-    "Enterprise cybersecurity solutions from Cognexa — managed firewall, vulnerability scanning, penetration testing, and 24/7 security operations via the Surakshitam platform.",
+    "Enterprise cybersecurity solutions from Cognexa — managed firewall, vulnerability scanning, and penetration testing via the Surakshitam platform.",
 };
 
 export default function CybersecurityPage() {
@@ -19,7 +19,7 @@ export default function CybersecurityPage() {
             Cybersecurity
           </h1>
           <p className="text-white/60 text-xl max-w-xl mb-8">
-            Enterprise-grade threat defense powered by the Surakshitam platform — managed firewall, vulnerability scanning, penetration testing, and 24/7 incident response.
+            Enterprise-grade threat defense powered by the Surakshitam platform — managed firewall, vulnerability scanning, and penetration testing.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button href="/contact" variant="crimson" size="lg">
