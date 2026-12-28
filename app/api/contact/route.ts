@@ -29,7 +29,8 @@ export async function POST(req: NextRequest) {
 
     const interestList = Array.isArray(interests) ? interests.join(", ") : (interests ?? "Not specified");
 
-    await resend.emails.send({
+    // Resend returns failures in `error` instead of throwing, so check it explicitly.
+    const { error: enquiryError } = await resend.emails.send({
       from: FROM,
       to: TO,
       replyTo: email,
@@ -83,8 +84,16 @@ export async function POST(req: NextRequest) {
       `,
     });
 
-    // Confirmation email to the prospect
-    await resend.emails.send({
+    if (enquiryError) {
+      console.error("Contact form error: enquiry email not accepted:", enquiryError.name, enquiryError.message);
+      return NextResponse.json(
+        { error: "We could not send your request. Please call +91 98989 31509 or email sales@cognexa.in." },
+        { status: 502 }
+      );
+    }
+
+    // Confirmation email to the prospect. The enquiry is already sent, so a failure here is only logged.
+    const { error: confirmationError } = await resend.emails.send({
       from: FROM,
       to: email,
       subject: `We received your request — Cognexa Technologies`,
@@ -120,6 +129,10 @@ export async function POST(req: NextRequest) {
         </div>
       `,
     });
+
+    if (confirmationError) {
+      console.error("Contact form: confirmation email not accepted:", confirmationError.name, confirmationError.message);
+    }
 
     return NextResponse.json({ success: true });
   } catch (err) {
