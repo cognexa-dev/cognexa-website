@@ -103,7 +103,7 @@ export default function CaseStudiesPage() {
             Want to discuss your own project?
           </h2>
           <Button href="/contact" variant="primary" size="lg">
-            Book a Free Audit →
+            Book a Free 20-Minute Call →
           </Button>
         </div>
       </div>

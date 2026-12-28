@@ -11,7 +11,7 @@ const sections = [
   {
     heading: "Information We Collect",
     content: [
-      "When you submit an enquiry or audit request through our website, we collect: your name, company name, work email address, phone number, job title, and the details of your enquiry.",
+      "When you submit an enquiry or call request through our website, we collect: your name, company name, work email address, phone number, job title, and the details of your enquiry.",
       "When you visit cognexa.in, our analytics service (Google Analytics) automatically collects: pages visited, time on site, browser type, device type, and approximate geographic location. This data is aggregated and does not identify you personally.",
       "We do not collect sensitive personal data (financial information, health data, biometric data) through our website.",
     ],
@@ -19,7 +19,7 @@ const sections = [
   {
     heading: "How We Use Your Information",
     content: [
-      "Contact and enquiry data is used exclusively to: respond to your audit or product enquiry, schedule discovery calls, and deliver the requested assessment.",
+      "Contact and enquiry data is used exclusively to: respond to your enquiry, schedule discovery calls, and deliver any services you request.",
       "We do not use your contact information to send unsolicited marketing communications. If you receive a follow-up from us, it is in direct response to your request.",
       "Analytics data is used in aggregate to understand how visitors use our site and to improve content and navigation.",
     ],

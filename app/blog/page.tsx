@@ -178,19 +178,18 @@ export default function BlogPage() {
         {/* CTA band */}
         <div className="border-t border-slate-100 bg-paper py-16">
           <div className="container-xl text-center">
-            <p className="eyebrow mb-4">Free assessment</p>
+            <p className="eyebrow mb-4">Free 20-minute call</p>
             <h2 className="font-display font-bold text-2xl lg:text-3xl text-ink mb-4 text-balance max-w-xl mx-auto">
               Reading about it is the first step. We help you act on it.
             </h2>
             <p className="text-muted text-base mb-8 max-w-md mx-auto">
-              Book a free security and AI readiness audit. We identify the gaps and hand you a
-              prioritized roadmap — no obligation.
+              Book a free 20-minute call. We will talk through your setup and suggest next steps. No obligation.
             </p>
             <a
               href="/contact"
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-sapphire-500 text-white font-semibold text-base hover:bg-sapphire-600 transition-colors"
             >
-              Book a Free Audit →
+              Book a Free 20-Minute Call →
             </a>
           </div>
         </div>

@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Cognexa Technologies",
     description:
-      "Enterprise cybersecurity, AI automation, and knowledge intelligence platforms. Book a free audit.",
+      "Enterprise cybersecurity, AI automation, and knowledge intelligence platforms. Book a free 20-minute call.",
     creator: "@cognexa_in",
   },
   alternates: {

@@ -110,7 +110,7 @@ export default function Hero() {
 
             <div className="flex flex-col sm:flex-row gap-3 mb-10">
               <Button href="/contact" variant="primary" size="lg">
-                Book a Free Audit
+                Book a Free 20-Minute Call
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
@@ -121,7 +121,7 @@ export default function Hero() {
             </div>
 
             <div className="flex items-center gap-3 flex-wrap">
-              <span className="text-xs text-white/30 uppercase tracking-widest">Trusted in</span>
+              <span className="text-xs text-white/30 uppercase tracking-widest">Designed for</span>
               {["BFSI", "Manufacturing", "Healthcare", "Government"].map((sector) => (
                 <span
                   key={sector}

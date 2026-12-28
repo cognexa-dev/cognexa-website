@@ -139,11 +139,11 @@ export default function AboutPage() {
             Ready to work with us?
           </h2>
           <p className="text-white/60 text-lg mb-8 max-w-xl mx-auto">
-            Start with a free security and AI readiness audit. We will identify where we can help most.
+            Start with a free 20-minute call. Tell us what worries you, and we will say honestly whether we can help.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button href="/contact" variant="primary" size="lg">
-              Book a Free Audit →
+              Book a Free 20-Minute Call →
             </Button>
             <a
               href="mailto:sales@cognexa.in"

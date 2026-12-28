@@ -232,7 +232,7 @@ export default function Header() {
               +91 98989 31509
             </Link>
             <Button href="/contact" variant="primary" size="md">
-              Book Free Audit
+              Book a Free Call
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
               </svg>
@@ -312,7 +312,7 @@ export default function Header() {
             <div className="h-px bg-slate-100 my-4" />
             <div className="px-3 space-y-3">
               <Button href="/contact" variant="primary" size="lg" className="w-full justify-center">
-                Book Free Audit
+                Book a Free Call
               </Button>
               <a
                 href="tel:+919898931509"

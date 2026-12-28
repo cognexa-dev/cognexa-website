@@ -19,7 +19,7 @@ export default function IndustriesPage() {
             Built for the sectors that cannot afford to fail.
           </h1>
           <p className="text-white/60 text-lg max-w-xl">
-            Every industry has distinct compliance requirements, operational rhythms, and risk profiles. We have built for all of them.
+            Every industry has distinct compliance requirements, operational rhythms, and risk profiles. We start by understanding yours.
           </p>
         </div>
       </div>
@@ -30,7 +30,7 @@ export default function IndustriesPage() {
             Ready to see how Cognexa fits your sector?
           </h2>
           <Button href="/contact" variant="primary" size="lg">
-            Book a Free Industry Assessment →
+            Book a Free 20-Minute Call →
           </Button>
         </div>
       </div>

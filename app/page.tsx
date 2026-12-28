@@ -49,10 +49,10 @@ const homeSchema = {
         },
         {
           "@type": "Question",
-          name: "How can I get a free cybersecurity audit from Cognexa?",
+          name: "How can I talk to Cognexa about cybersecurity?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "You can book a free security and AI readiness audit by visiting cognexa.in/contact, calling +91 98989 31509, or emailing sales@cognexa.in. The audit covers your current security posture, AI readiness, and data governance — with a prioritized action plan delivered at no cost.",
+            text: "You can book a free 20-minute call by visiting cognexa.in/contact, calling +91 98989 31509, or emailing sales@cognexa.in. We discuss your current setup and concerns and suggest next steps. A full security check is a separate, paid service.",
           },
         },
         {

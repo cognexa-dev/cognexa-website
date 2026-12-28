@@ -33,11 +33,11 @@ export async function POST(req: NextRequest) {
       from: FROM,
       to: TO,
       replyTo: email,
-      subject: `New audit request — ${company} (${name})`,
+      subject: `New call request — ${company} (${name})`,
       html: `
         <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; padding: 24px;">
           <div style="background: #0A1628; border-radius: 12px; padding: 24px; margin-bottom: 24px;">
-            <h1 style="color: white; font-size: 20px; margin: 0 0 4px;">New Audit Request</h1>
+            <h1 style="color: white; font-size: 20px; margin: 0 0 4px;">New Call Request</h1>
             <p style="color: rgba(255,255,255,0.5); font-size: 13px; margin: 0;">Submitted via cognexa.in</p>
           </div>
 
@@ -96,16 +96,16 @@ export async function POST(req: NextRequest) {
           </div>
 
           <p style="color: #0A1628; font-size: 15px; line-height: 1.6;">
-            Your audit request for <strong>${company}</strong> has been received.
-            A Cognexa specialist will review your details and reach out to confirm the scope of your free assessment.
+            Your call request for <strong>${company}</strong> has been received.
+            We will review your details and contact you to arrange your free 20-minute call.
           </p>
 
           <div style="margin-top: 24px; padding: 20px; background: #f7f9fc; border-radius: 8px;">
             <p style="font-size: 13px; font-weight: 600; color: #0A1628; margin: 0 0 12px;">What to expect</p>
             <ol style="margin: 0; padding-left: 20px; color: #64748b; font-size: 13px; line-height: 2;">
-              <li>Confirmation call within 4 business hours to align on scope</li>
-              <li>Structured discovery session — typically 60 minutes</li>
-              <li>Written assessment and prioritized action plan</li>
+              <li>We contact you within 4 business hours to agree a time</li>
+              <li>A free 20-minute call about your setup and concerns</li>
+              <li>If you want a full security check or other work, we send a separate written quote</li>
             </ol>
           </div>
 

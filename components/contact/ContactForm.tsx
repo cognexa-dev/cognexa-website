@@ -3,7 +3,7 @@
 import { useState, useRef } from "react";
 
 const interests = [
-  "Cybersecurity audit (Surakshitam)",
+  "Cybersecurity (Surakshitam)",
   "AI automation assessment (Aurobit)",
   "Knowledge intelligence demo (Vidya AI)",
   "Enterprise data management",
@@ -75,8 +75,8 @@ export default function ContactForm() {
         <div>
           <h3 className="font-display font-bold text-xl text-ink mb-2">Request received</h3>
           <p className="text-muted text-sm leading-relaxed mb-4">
-            We have your details and will reach out within 4 business hours to confirm
-            scope. Check your inbox — a confirmation has been sent.
+            We have your details and will reach out within 4 business hours to agree
+            a time for your call. Check your inbox — a confirmation has been sent.
           </p>
           <p className="text-sm text-muted">
             Questions now?{" "}
@@ -246,7 +246,7 @@ export default function ContactForm() {
             </>
           ) : (
             <>
-              Submit Audit Request
+              Request a Call
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
               </svg>

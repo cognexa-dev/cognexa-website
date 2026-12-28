@@ -23,7 +23,7 @@ export default function CybersecurityPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button href="/contact" variant="crimson" size="lg">
-              Book a Security Audit →
+              Book a Free 20-Minute Call →
             </Button>
             <Button href="/products/surakshitam" variant="ghost-light" size="lg">
               Explore Surakshitam →

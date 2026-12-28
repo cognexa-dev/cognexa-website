@@ -284,17 +284,16 @@ export default async function BlogPostPage({
               {/* CTA */}
               <div className="rounded-2xl bg-navy-900 p-6 sticky top-24">
                 <p className="text-white font-display font-bold text-lg mb-2">
-                  Free security & AI audit
+                  Free 20-minute call
                 </p>
                 <p className="text-white/50 text-sm mb-5 leading-relaxed">
-                  Get a no-obligation assessment of your security posture and AI readiness.
-                  Delivered as a written report.
+                  Talk through your security or AI project with us and get clear next steps. No obligation.
                 </p>
                 <a
                   href="/contact"
                   className="block w-full text-center px-5 py-3 rounded-xl bg-sapphire-500 text-white font-semibold text-sm hover:bg-sapphire-600 transition-colors"
                 >
-                  Book Free Audit →
+                  Book a Free Call →
                 </a>
                 <a
                   href="tel:+919898931509"

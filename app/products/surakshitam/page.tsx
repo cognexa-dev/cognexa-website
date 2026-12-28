@@ -188,7 +188,7 @@ export default function SurakshitamPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button href="/contact" variant="crimson" size="lg">
-                Book a Security Audit
+                Book a Free 20-Minute Call
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
@@ -262,10 +262,10 @@ export default function SurakshitamPage() {
             Ready to close your security gaps?
           </h2>
           <p className="text-white/70 text-lg mb-8 max-w-xl mx-auto">
-            Start with a free Surakshitam assessment. We identify your highest-risk vulnerabilities and deliver a prioritized remediation plan at no cost.
+            Start with a free 20-minute call. We will talk through your office setup and suggest what to look at first.
           </p>
           <Button href="/contact" variant="secondary" size="lg">
-            Book Free Security Audit →
+            Book a Free 20-Minute Call →
           </Button>
         </div>
       </section>

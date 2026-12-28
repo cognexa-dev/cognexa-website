@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import ContactForm from "@/components/contact/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Book a Free Security & AI Audit",
+  title: "Book a Free 20-Minute Call",
   description:
-    "Request a free enterprise security and AI readiness audit from Cognexa. Our specialists assess your posture and deliver a prioritized action plan. No obligation.",
+    "Book a free 20-minute call with Cognexa about your office security, firewall or AI project. Get clear next steps. No obligation.",
   alternates: { canonical: "https://cognexa.in/contact" },
   openGraph: {
-    title: "Book a Free Audit | Cognexa Technologies",
-    description: "Free enterprise cybersecurity and AI readiness audit. No obligation — just a clear action plan.",
+    title: "Book a Free 20-Minute Call | Cognexa Technologies",
+    description: "Talk to us about your security or AI project. No obligation, just clear next steps.",
     url: "https://cognexa.in/contact",
   },
 };
@@ -43,12 +43,12 @@ export default function ContactPage() {
       <div className="bg-navy-900 py-16 lg:py-20 relative overflow-hidden">
         <div className="absolute inset-0 grid-dots opacity-40" />
         <div className="relative container-xl">
-          <p className="eyebrow-light mb-4">Free assessment · No obligation</p>
+          <p className="eyebrow-light mb-4">Free call · No obligation</p>
           <h1 className="font-display font-bold text-4xl lg:text-5xl text-white mb-4 text-balance max-w-2xl">
-            Book a Free Security & AI Audit
+            Book a Free 20-Minute Call
           </h1>
           <p className="text-white/60 text-lg max-w-xl">
-            Tell us where your priorities are. We will identify risks, gaps, and the fastest path to measurable improvement.
+            Tell us where your priorities are. We will talk through your setup and suggest a sensible next step.
           </p>
         </div>
       </div>
@@ -88,10 +88,10 @@ export default function ContactPage() {
               <h2 className="font-display font-bold text-base text-ink mb-4">What happens next</h2>
               <ol className="space-y-4">
                 {[
-                  { step: "01", text: "We review your submission and assign the right specialist." },
-                  { step: "02", text: "You receive a call within 4 business hours to confirm scope." },
-                  { step: "03", text: "We conduct a structured discovery session — typically 60 minutes." },
-                  { step: "04", text: "You receive a written assessment and prioritized roadmap." },
+                  { step: "01", text: "We review your details." },
+                  { step: "02", text: "We contact you within 4 business hours to agree a time." },
+                  { step: "03", text: "We talk for 20 minutes, free of charge." },
+                  { step: "04", text: "If you want a full security check or other work, we send a separate written quote." },
                 ].map((item) => (
                   <li key={item.step} className="flex gap-3">
                     <span className="font-mono text-xs font-bold text-sapphire-500 mt-0.5 flex-shrink-0">{item.step}</span>
@@ -109,7 +109,7 @@ export default function ContactPage() {
                 </svg>
                 <div>
                   <p className="text-white font-semibold text-sm">No commitment required</p>
-                  <p className="text-white/50 text-xs mt-1">The audit is genuinely free. There is no obligation to purchase, and we do not follow up with unsolicited sales calls.</p>
+                  <p className="text-white/50 text-xs mt-1">The 20-minute call is genuinely free. There is no obligation to purchase, and we do not follow up with unsolicited sales calls.</p>
                 </div>
               </div>
             </div>
