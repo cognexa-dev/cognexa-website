@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Hero from "@/components/home/Hero";
 import ThreePillars from "@/components/home/ThreePillars";
+import SecurityLeadMagnet from "@/components/home/SecurityLeadMagnet";
 import ProductSpotlights from "@/components/home/ProductSpotlights";
 import Process from "@/components/home/Process";
 import Industries from "@/components/home/Industries";
@@ -77,6 +78,7 @@ export default function Home() {
       />
       <Hero />
       <ThreePillars />
+      <SecurityLeadMagnet />
       <ProductSpotlights />
       <Process />
       <Industries />

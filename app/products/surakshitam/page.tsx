@@ -187,14 +187,14 @@ export default function SurakshitamPage() {
               A complete enterprise cybersecurity suite — managed firewall, vulnerability scanning, and penetration testing.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button href="/contact" variant="crimson" size="lg">
+              <Button href="/contact?interest=cybersecurity" variant="crimson" size="lg">
                 Book a Free 20-Minute Call
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
               </Button>
               <Button href="/solutions/cybersecurity" variant="ghost-light" size="lg">
-                Learn about our approach
+                See Office Security Check
               </Button>
             </div>
           </div>
@@ -245,12 +245,50 @@ export default function SurakshitamPage() {
         </div>
       </section>
 
-      <section className="bg-paper border-t border-slate-100 py-14">
-        <div className="container-xl max-w-3xl text-center">
-          <h2 className="font-display font-bold text-2xl text-ink mb-3">See Kavach in a real office</h2>
-          <p className="text-muted mb-5">Read how our pilot runs in a 40–50 user office, including the problems we found and fixed.</p>
-          <Link href="/case-studies/kavach-office-firewall-pilot" className="font-semibold text-crimson-600 hover:underline">
-            Read the Kavach pilot case study →
+      <section className="bg-paper border-t border-slate-100 py-16 lg:py-20">
+        <div className="container-xl grid lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-6">
+            <p className="eyebrow mb-3">Live pilot proof</p>
+            <h2 className="font-display font-bold text-2xl lg:text-3xl text-ink mb-3 text-balance">
+              See Kavach running in a real 40–50 user office
+            </h2>
+            <p className="text-muted text-base leading-relaxed mb-6">
+              Read the anonymized October 2026 audit from Vashishtha Luxury Fashion Limited — including what we blocked, the hidden bandwidth drain we found, and the early hardware issues we fixed.
+            </p>
+            <div className="flex flex-wrap gap-4 items-center">
+              <Link href="/case-studies/kavach-office-firewall-pilot" className="btn-primary bg-crimson-500 hover:bg-crimson-600">
+                Read the Kavach pilot case study →
+              </Link>
+              <Link href="/solutions/cybersecurity" className="text-sm font-semibold text-ink hover:text-crimson-600">
+                See the 1-week Office Security Check
+              </Link>
+            </div>
+          </div>
+
+          <div className="lg:col-span-6 grid grid-cols-2 gap-4">
+            {[
+              { value: "9.1M", label: "Network flows inspected" },
+              { value: "107,541", label: "Unwanted & high-risk requests blocked" },
+              { value: "11,135/day", label: "Inbound probes dropped" },
+              { value: "69.3 GB", label: "Social & video streaming uncovered" },
+            ].map((item) => (
+              <div key={item.label} className="rounded-xl border border-slate-200/80 bg-white p-5">
+                <p className="font-display font-bold text-2xl lg:text-3xl text-crimson-600 tabular-nums">{item.value}</p>
+                <p className="text-xs text-muted mt-1 leading-snug">{item.label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Honest scope note */}
+      <section className="bg-white border-t border-slate-100 py-10">
+        <div className="container-xl flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-sm text-muted">
+          <p className="max-w-3xl">
+            <strong className="text-ink">Clear scope:</strong> Kavach is one layer alongside backups, endpoint protection, MFA and staff awareness. We are not CERT-In empanelled, and support hours are agreed in writing per contract.
+          </p>
+          <Link href="/contact?interest=cybersecurity" className="font-semibold text-crimson-600 hover:underline whitespace-nowrap">
+            Ask a question →
           </Link>
         </div>
       </section>
@@ -264,7 +302,7 @@ export default function SurakshitamPage() {
           <p className="text-white/70 text-lg mb-8 max-w-xl mx-auto">
             Start with a free 20-minute call. We will talk through your office setup and suggest what to look at first.
           </p>
-          <Button href="/contact" variant="secondary" size="lg">
+          <Button href="/contact?interest=cybersecurity" variant="secondary" size="lg">
             Book a Free 20-Minute Call →
           </Button>
         </div>

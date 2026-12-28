@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 
 const interests = [
   "Cybersecurity (Surakshitam)",
@@ -11,6 +11,19 @@ const interests = [
   "Custom development / consulting",
 ];
 
+const interestAliases: Record<string, string> = {
+  cybersecurity: "Cybersecurity (Surakshitam)",
+  kavach: "Cybersecurity (Surakshitam)",
+  surakshitam: "Cybersecurity (Surakshitam)",
+  automation: "AI automation assessment (Aurobit)",
+  aurobit: "AI automation assessment (Aurobit)",
+  knowledge: "Knowledge intelligence demo (Vidya AI)",
+  "vidya-ai": "Knowledge intelligence demo (Vidya AI)",
+  data: "Enterprise data management",
+  fullstack: "Full stack assessment",
+  consulting: "Custom development / consulting",
+};
+
 type State = "idle" | "submitting" | "success" | "error";
 
 export default function ContactForm() {
@@ -18,6 +31,14 @@ export default function ContactForm() {
   const [errorMsg, setErrorMsg] = useState("");
   const [selectedInterests, setSelectedInterests] = useState<string[]>([]);
   const formRef = useRef<HTMLFormElement>(null);
+
+  useEffect(() => {
+    const param = new URLSearchParams(window.location.search).get("interest")?.toLowerCase();
+    const mapped = param ? interestAliases[param] : undefined;
+    if (mapped) {
+      setSelectedInterests((prev) => (prev.includes(mapped) ? prev : [...prev, mapped]));
+    }
+  }, []);
 
   const toggleInterest = (item: string) =>
     setSelectedInterests((prev) =>
